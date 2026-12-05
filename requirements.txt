@@ -1,0 +1,8 @@
+# Зависимости FaceMask во время работы (допустимые диапазоны).
+# Реально проверена только версия из requirements-lock.txt.
+# Одновременно ставить несколько пакетов OpenCV нельзя (opencv-python, opencv-contrib-python и т.п.).
+numpy>=2.0,<3
+opencv-python-headless>=4.10,<5
+PySide6-Essentials>=6.12.1,<7
+pyvirtualcam>=0.15,<1
+platformdirs>=4.0,<5

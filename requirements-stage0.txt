@@ -1,0 +1,10 @@
+# Версии, проверенные на Этапе 0 (Linux x86_64, Python 3.12.3). Windows пока НЕ проверялся.
+# PySide6-Essentials вместо мета-пакета PySide6: мета-пакет тянет WebEngine/Addons/Pdf, они не нужны.
+# opencv-python-headless вместо opencv-python: окна рисует Qt, GUI-часть OpenCV не нужна.
+numpy==2.5.5
+opencv-python-headless==4.14.0.94
+PySide6-Essentials==6.12.1
+pyvirtualcam==0.15.0
+platformdirs==4.14.9
+pytest==9.2.0
+ruff==0.17.6
