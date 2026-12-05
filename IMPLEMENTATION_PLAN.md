@@ -39,6 +39,12 @@ Claude выполняет один этап за раз в обычном веб
 
 ## Этап 1 — каркас приложения
 
+**Статус (2026-12-05): сделано в sandbox; ждёт проверки на ПК пользователя.**
+- Сделано: `pyproject.toml`, `src/facemask/` (окно PySide6, настройки JSON через platformdirs, журнал с очисткой от массивов/байт), 27 автотестов, README, `scripts/facemask.bat|sh`.
+- Sandbox (Linux): `ruff check` без замечаний; `pytest` — 27 passed; запуск окна offscreen и снимок окна; `pip install -e .` в чистом окружении; `facemask.sh` и режим `test` — ок.
+- На ПК: `scripts\run_tests.bat` (тесты), `scripts\facemask.bat` (окно; размер должен запоминаться; `settings.json` и `Logs\facemask.log` — в `%LOCALAPPDATA%\FaceMask`). Окно запускалось и журнал создавался (2026-12-06).
+- Не сделано сознательно: `app_controller.py`, `network_policy.py` и прочие модули из дерева ТЗ (появятся, когда понадобятся).
+
 - настроить `pyproject.toml`, структуру `src/`, pytest и Ruff;
 - создать простое PySide6 окно;
 - добавить локальное логирование без кадров и персональных данных;

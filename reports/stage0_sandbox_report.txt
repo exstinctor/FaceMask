@@ -1,0 +1,17 @@
+# Отчёт smoke-теста, sandbox Claude (Ubuntu 24.04.5, Python 3.12.3, 1 CPU, без камеры), 2026-12-05, ревизия 2
+# Команда: ./scripts/check_stage0.sh camera  (версии из requirements-lock.txt)
+python 3.12.3 | Linux 6.18.44-fc-v1252 | x86_64
+пакеты OpenCV: ['opencv-python-headless']
+PySide6-Essentials 6.12.1 | shiboken6 6.12.1
+numpy 2.5.5 | opencv 4.14.0
+cv2.FaceDetectorYN: есть
+cv2.calcOpticalFlowPyrLK: есть
+DNN-цели (стандартный backend): [0]
+CUDA-устройств в этой сборке OpenCV: 0 (GPU не используем без успешного пробного inference)
+папка настроек: ~/.config/FaceMask
+PySide6 6.12.1 | Qt 6.12.1 | QImage из numpy: ok
+pyvirtualcam импортируется: True
+камера 0: открыта=False, кадр получен=False
+виртуальная камера недоступна: RuntimeError: 'v4l2loopback' backend: No v4l2 loopback device found at /dev/video[0-99]. Did you run 'modprobe v4l2loopback'? See also pyvirtualcam's documentation.
+
+ИТОГ: всё нужное импортируется
